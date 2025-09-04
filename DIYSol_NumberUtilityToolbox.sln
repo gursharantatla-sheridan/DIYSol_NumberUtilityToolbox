@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DIYSol_NumberUtilityToolbox", "DIYSol_NumberUtilityToolbox\DIYSol_NumberUtilityToolbox.csproj", "{A7B865A8-5306-49E7-94B4-3C6B425D21A8}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A7B865A8-5306-49E7-94B4-3C6B425D21A8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A7B865A8-5306-49E7-94B4-3C6B425D21A8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A7B865A8-5306-49E7-94B4-3C6B425D21A8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A7B865A8-5306-49E7-94B4-3C6B425D21A8}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {47BB1E92-A98A-49B4-8DDF-07C6A1C18FB4}
+	EndGlobalSection
+EndGlobal
